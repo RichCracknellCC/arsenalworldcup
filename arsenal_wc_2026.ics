@@ -1,0 +1,303 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Arsenal WC Calendar//EN
+X-WR-CALNAME:Arsenal FC 2026 World Cup Matches
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Brazil vs Morocco (Gabriel Magalhães\, Gabriel Martin
+ elli...)
+DTSTART:20260613T180000
+DTEND:20260613T200000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-13_brazil_morocco@2026
+DESCRIPTION:FIFA World Cup 2026 - Group C\nVenue: New York/New Jersey (Eas
+ t Rutherford)\nResult: Pending\nArsenal Players:\n  • Gabriel Magalhães
+  (Brazil) — None mins\n  • Gabriel Martinelli (Brazil) — None mins\n
+LOCATION:New York/New Jersey (East Rutherford)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Germany vs Curaçao (Kai Havertz...)
+DTSTART:20260614T120000
+DTEND:20260614T140000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-14_germany_curaçao@2026
+DESCRIPTION:FIFA World Cup 2026 - Group E\nVenue: Houston\nResult: Pending
+ \nArsenal Players:\n  • Kai Havertz (Germany) — None mins\n
+LOCATION:Houston
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Netherlands vs Japan (...)
+DTSTART:20260614T150000
+DTEND:20260614T170000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-14_netherlands_japan@2026
+DESCRIPTION:FIFA World Cup 2026 - Group F\nVenue: Dallas (Arlington)\nResu
+ lt: Pending\n
+LOCATION:Dallas (Arlington)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Ivory Coast vs Ecuador (Piero Hincapié...)
+DTSTART:20260614T190000
+DTEND:20260614T210000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-14_ivory coast_ecuador@2026
+DESCRIPTION:FIFA World Cup 2026 - Group E\nVenue: Philadelphia\nResult: Pe
+ nding\nArsenal Players:\n  • Piero Hincapié (Ecuador) — None mins\n
+LOCATION:Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Sweden vs Tunisia (Viktor Gyökeres...)
+DTSTART:20260614T200000
+DTEND:20260614T220000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-14_sweden_tunisia@2026
+DESCRIPTION:FIFA World Cup 2026 - Group F\nVenue: Monterrey (Guadalupe)\nR
+ esult: Pending\nArsenal Players:\n  • Viktor Gyökeres (Sweden) — None
+  mins\n
+LOCATION:Monterrey (Guadalupe)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Belgium vs Egypt (Leandro Trossard...)
+DTSTART:20260615T120000
+DTEND:20260615T140000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-15_belgium_egypt@2026
+DESCRIPTION:FIFA World Cup 2026 - Group G\nVenue: Seattle\nResult: Pending
+ \nArsenal Players:\n  • Leandro Trossard (Belgium) — None mins\n
+LOCATION:Seattle
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Spain vs Cape Verde (David Raya\, Mikel Merino...)
+DTSTART:20260615T120000
+DTEND:20260615T140000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-15_spain_cape verde@2026
+DESCRIPTION:FIFA World Cup 2026 - Group H\nVenue: Atlanta\nResult: Pending
+ \nArsenal Players:\n  • David Raya (Spain) — None mins\n  • Mikel Me
+ rino (Spain) — None mins\n  • Martín Zubimendi (Spain) — None mins\
+ n
+LOCATION:Atlanta
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: France vs Senegal (William Saliba...)
+DTSTART:20260616T150000
+DTEND:20260616T170000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-16_france_senegal@2026
+DESCRIPTION:FIFA World Cup 2026 - Group I\nVenue: New York/New Jersey (Eas
+ t Rutherford)\nResult: Pending\nArsenal Players:\n  • William Saliba (Fr
+ ance) — None mins\n
+LOCATION:New York/New Jersey (East Rutherford)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Iraq vs Norway (Martin Ødegaard...)
+DTSTART:20260616T180000
+DTEND:20260616T200000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-16_iraq_norway@2026
+DESCRIPTION:FIFA World Cup 2026 - Group I\nVenue: Boston (Foxborough)\nRes
+ ult: Pending\nArsenal Players:\n  • Martin Ødegaard (Norway) — None m
+ ins\n
+LOCATION:Boston (Foxborough)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: England vs Croatia (Declan Rice\, Eberechi Eze...)
+DTSTART:20260617T150000
+DTEND:20260617T170000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-17_england_croatia@2026
+DESCRIPTION:FIFA World Cup 2026 - Group L\nVenue: Dallas (Arlington)\nResu
+ lt: Pending\nArsenal Players:\n  • Declan Rice (England) — None mins\n
+   • Eberechi Eze (England) — None mins\n  • Bukayo Saka (England) 
+ — None mins\n  • Noni Madueke (England) — None mins\n
+LOCATION:Dallas (Arlington)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Brazil vs Haiti (Gabriel Magalhães\, Gabriel Martinel
+ li...)
+DTSTART:20260619T203000
+DTEND:20260619T223000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-19_brazil_haiti@2026
+DESCRIPTION:FIFA World Cup 2026 - Group C\nVenue: Philadelphia\nResult: Pe
+ nding\nArsenal Players:\n  • Gabriel Magalhães (Brazil) — None mins\n
+   • Gabriel Martinelli (Brazil) — None mins\n
+LOCATION:Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Netherlands vs Sweden (Viktor Gyökeres...)
+DTSTART:20260620T120000
+DTEND:20260620T140000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-20_netherlands_sweden@2026
+DESCRIPTION:FIFA World Cup 2026 - Group F\nVenue: Houston\nResult: Pending
+ \nArsenal Players:\n  • Viktor Gyökeres (Sweden) — None mins\n
+LOCATION:Houston
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Germany vs Ivory Coast (Kai Havertz...)
+DTSTART:20260620T160000
+DTEND:20260620T180000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-20_germany_ivory coast@2026
+DESCRIPTION:FIFA World Cup 2026 - Group E\nVenue: Toronto\nResult: Pending
+ \nArsenal Players:\n  • Kai Havertz (Germany) — None mins\n
+LOCATION:Toronto
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Ecuador vs Curaçao (Piero Hincapié...)
+DTSTART:20260620T190000
+DTEND:20260620T210000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-20_ecuador_curaçao@2026
+DESCRIPTION:FIFA World Cup 2026 - Group E\nVenue: Kansas City\nResult: Pen
+ ding\nArsenal Players:\n  • Piero Hincapié (Ecuador) — None mins\n
+LOCATION:Kansas City
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Belgium vs Iran (Leandro Trossard...)
+DTSTART:20260621T120000
+DTEND:20260621T140000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-21_belgium_iran@2026
+DESCRIPTION:FIFA World Cup 2026 - Group G\nVenue: Los Angeles (Inglewood)\
+ nResult: Pending\nArsenal Players:\n  • Leandro Trossard (Belgium) — N
+ one mins\n
+LOCATION:Los Angeles (Inglewood)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Spain vs Saudi Arabia (David Raya\, Mikel Merino...)
+DTSTART:20260621T120000
+DTEND:20260621T140000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-21_spain_saudi arabia@2026
+DESCRIPTION:FIFA World Cup 2026 - Group H\nVenue: Atlanta\nResult: Pending
+ \nArsenal Players:\n  • David Raya (Spain) — None mins\n  • Mikel Me
+ rino (Spain) — None mins\n  • Martín Zubimendi (Spain) — None mins\
+ n
+LOCATION:Atlanta
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: France vs Iraq (William Saliba...)
+DTSTART:20260622T170000
+DTEND:20260622T190000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-22_france_iraq@2026
+DESCRIPTION:FIFA World Cup 2026 - Group I\nVenue: Philadelphia\nResult: Pe
+ nding\nArsenal Players:\n  • William Saliba (France) — None mins\n
+LOCATION:Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Norway vs Senegal (Martin Ødegaard...)
+DTSTART:20260622T200000
+DTEND:20260622T220000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-22_norway_senegal@2026
+DESCRIPTION:FIFA World Cup 2026 - Group I\nVenue: New York/New Jersey (Eas
+ t Rutherford)\nResult: Pending\nArsenal Players:\n  • Martin Ødegaard (
+ Norway) — None mins\n
+LOCATION:New York/New Jersey (East Rutherford)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: England vs Ghana (Declan Rice\, Eberechi Eze...)
+DTSTART:20260623T160000
+DTEND:20260623T180000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-23_england_ghana@2026
+DESCRIPTION:FIFA World Cup 2026 - Group L\nVenue: Boston (Foxborough)\nRes
+ ult: Pending\nArsenal Players:\n  • Declan Rice (England) — None mins\
+ n  • Eberechi Eze (England) — None mins\n  • Bukayo Saka (England) 
+ — None mins\n  • Noni Madueke (England) — None mins\n
+LOCATION:Boston (Foxborough)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Scotland vs Brazil (Gabriel Magalhães\, Gabriel Marti
+ nelli...)
+DTSTART:20260624T180000
+DTEND:20260624T200000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-24_scotland_brazil@2026
+DESCRIPTION:FIFA World Cup 2026 - Group C\nVenue: Miami (Miami Gardens)\nR
+ esult: Pending\nArsenal Players:\n  • Gabriel Magalhães (Brazil) — No
+ ne mins\n  • Gabriel Martinelli (Brazil) — None mins\n
+LOCATION:Miami (Miami Gardens)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Ecuador vs Germany (Piero Hincapié\, Kai Havertz...)
+DTSTART:20260625T160000
+DTEND:20260625T180000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-25_ecuador_germany@2026
+DESCRIPTION:FIFA World Cup 2026 - Group E\nVenue: New York/New Jersey (Eas
+ t Rutherford)\nResult: Pending\nArsenal Players:\n  • Piero Hincapié (E
+ cuador) — None mins\n  • Kai Havertz (Germany) — None mins\n
+LOCATION:New York/New Jersey (East Rutherford)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Japan vs Sweden (Viktor Gyökeres...)
+DTSTART:20260625T180000
+DTEND:20260625T200000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-25_japan_sweden@2026
+DESCRIPTION:FIFA World Cup 2026 - Group F\nVenue: Dallas (Arlington)\nResu
+ lt: Pending\nArsenal Players:\n  • Viktor Gyökeres (Sweden) — None mi
+ ns\n
+LOCATION:Dallas (Arlington)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Tunisia vs Netherlands (...)
+DTSTART:20260625T180000
+DTEND:20260625T200000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-25_tunisia_netherlands@2026
+DESCRIPTION:FIFA World Cup 2026 - Group F\nVenue: Kansas City\nResult: Pen
+ ding\n
+LOCATION:Kansas City
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Norway vs France (Martin Ødegaard\, William Saliba...
+ )
+DTSTART:20260626T150000
+DTEND:20260626T170000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-26_norway_france@2026
+DESCRIPTION:FIFA World Cup 2026 - Group I\nVenue: Boston (Foxborough)\nRes
+ ult: Pending\nArsenal Players:\n  • Martin Ødegaard (Norway) — None m
+ ins\n  • William Saliba (France) — None mins\n
+LOCATION:Boston (Foxborough)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Uruguay vs Spain (David Raya\, Mikel Merino...)
+DTSTART:20260626T180000
+DTEND:20260626T200000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-26_uruguay_spain@2026
+DESCRIPTION:FIFA World Cup 2026 - Group H\nVenue: Guadalajara (Zapopan)\nR
+ esult: Pending\nArsenal Players:\n  • David Raya (Spain) — None mins\n
+   • Mikel Merino (Spain) — None mins\n  • Martín Zubimendi (Spain) 
+ — None mins\n
+LOCATION:Guadalajara (Zapopan)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: New Zealand vs Belgium (Leandro Trossard...)
+DTSTART:20260626T200000
+DTEND:20260626T220000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-26_new zealand_belgium@2026
+DESCRIPTION:FIFA World Cup 2026 - Group G\nVenue: Vancouver\nResult: Pendi
+ ng\nArsenal Players:\n  • Leandro Trossard (Belgium) — None mins\n
+LOCATION:Vancouver
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arsenal WC: Panama vs England (Declan Rice\, Eberechi Eze...)
+DTSTART:20260627T170000
+DTEND:20260627T190000
+DTSTAMP:20260616T130432Z
+UID:arsenal-wc-2026-06-27_panama_england@2026
+DESCRIPTION:FIFA World Cup 2026 - Group L\nVenue: New York/New Jersey (Eas
+ t Rutherford)\nResult: Pending\nArsenal Players:\n  • Declan Rice (Engla
+ nd) — None mins\n  • Eberechi Eze (England) — None mins\n  • Bukay
+ o Saka (England) — None mins\n  • Noni Madueke (England) — None mins
+ \n
+LOCATION:New York/New Jersey (East Rutherford)
+END:VEVENT
+END:VCALENDAR
